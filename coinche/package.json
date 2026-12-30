@@ -1,0 +1,24 @@
+{
+  "name": "coinche-entre-amis",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Coinche en ligne entre amis : comptes, règles réglables, jetons fictifs et roue quotidienne",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test",
+    "admin": "node --disable-warning=ExperimentalWarning scripts/admin.js"
+  },
+  "dependencies": {
+    "pg": "^8.23.1",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@electric-sql/pglite-socket": "^0.3.5"
+  }
+}
